@@ -1,0 +1,27 @@
+# AI Interview Coach - Python Dependencies
+
+# Audio recording and processing
+pyaudio==0.2.14
+wave
+
+# API clients
+requests==2.31.0
+
+# PDF generation (optional, for export feature)
+weasyprint==60.1
+
+# GUI (included in Python standard library)
+# tkinter - comes with Python
+
+# Standard library packages (no installation needed)
+# - threading
+# - queue
+# - json
+# - datetime
+# - os
+# - pathlib
+# - re
+# - collections
+
+# Note: Ollama must be installed separately from https://ollama.ai
+# No Python package needed - uses REST API
